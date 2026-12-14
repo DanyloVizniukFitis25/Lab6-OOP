@@ -1,0 +1,5 @@
+out/
+shop_data.ser
+invoices/
+reports/
+errors.log
